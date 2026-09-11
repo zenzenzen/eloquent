@@ -20,6 +20,28 @@ meaning, emphasis, or reader's understanding needs it.
 
 ## Samples
 
+### From AI-style slop to a clear update
+
+This fictional example represents the kind of generic, over-polished language
+an AI writing assistant can produce. It is not attributed to a specific model.
+
+**Draft**
+
+> In today's rapidly evolving landscape, we're thrilled to share a pivotal
+> milestone: 18 customers completed onboarding this week. This isn't just a
+> number — it's a testament to the transformative momentum behind our
+> customer-first journey. As we move forward, we'll leverage feedback to
+> address the billing issue some customers encountered during setup and share
+> an update on Friday.
+
+**Edit**
+
+> Eighteen customers completed onboarding this week. Some hit a billing issue
+> during setup; we'll address it and share an update on Friday.
+
+The edit keeps the count, the problem, and the commitment. It removes the
+celebratory framing that does not help the reader understand what happened.
+
 ### A routine project update
 
 **Draft**
