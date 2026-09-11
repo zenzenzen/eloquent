@@ -1,6 +1,8 @@
 # Eloquent
+Do you cringe at "Yes, you're absolutely right!" "load-bearing" "it's not X, it's Y"?
+Me too. Haaaate it with a passion.
 
-Eloquent is a Codex skill for editing and drafting prose that sounds like it
+So I made Eloquent: a Codex skill for editing and drafting prose that sounds like it
 was written for a real reader. It cuts formulaic rhetoric without flattening
 the author's voice or quietly changing the facts.
 
