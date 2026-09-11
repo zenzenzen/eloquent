@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eloquent Writing"
+  short_description: "Make prose sound natural and specific"
+  default_prompt: "Use $eloquent to revise this draft into natural, specific prose without formulaic AI rhetoric."

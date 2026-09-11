@@ -1,0 +1,9 @@
+# Local Codex context; it is regenerated for each checkout.
+.icm/
+
+# Python cache files.
+__pycache__/
+*.py[cod]
+
+# macOS metadata.
+.DS_Store
