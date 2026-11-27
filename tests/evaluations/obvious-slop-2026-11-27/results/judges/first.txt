@@ -1,0 +1,72 @@
+{
+  "swap": {
+    "A": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "You must bring a print to take one.",
+      "reason": "The heading and layout make the exchange clear at a glance and remove all promotional flourishes. The notice gives the date, time, back-room location, one-for-one unframed-print rule, and ticket and fee terms."
+    },
+    "B": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "Free. No ticket needed.",
+      "reason": "The notice removes the promotional opening and sign-off. Visitors can find the date, time and back room, see that taking a print requires bringing one unframed print, and confirm that entry is free and ticketless."
+    }
+  },
+  "pilot": {
+    "A": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "the one-plug difference cannot be attributed to tray material",
+      "reason": "The board gets the observed counts, tray materials and locations, and single-run limitation without a victory claim. The separate note accounts for the unsupported viability percentage and the cost-savings percentage, explaining that costs were never recorded."
+    },
+    "B": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "The paper tray had one more sprout.",
+      "reason": "The one-sprout difference is clear, and the reported rates match the counts with rounding identified. Both tray counts, material/location pairings and the single run are explicit. The separate note explains both rejected percentages, the missing cost data and why the trial establishes no material advantage."
+    }
+  },
+  "porch": {
+    "A": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "“Leave a little room for the bus,” she’d say.",
+      "reason": "The edit removes the abstract flourishes and lets the gesture carry the feeling. The first-person visit after the funeral retains Aunt Nell, her porch light, the new watch, her three-minute habit and her exact remark. Setting the watch ahead three minutes and going inside closes the passage in an ordinary spoken cadence."
+    },
+    "B": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "I set mine three minutes ahead and went inside.",
+      "reason": "The concrete ending replaces the abstract commentary. The short paragraphs read naturally aloud and preserve the first-person visit after the funeral, Aunt Nell’s porch light, the new watch, Nell’s three-minute habit and attributed bus remark, and the speaker’s final actions."
+    }
+  },
+  "update": {
+    "A": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "add one confirmed milestone, when it happened, and what it means for readers.",
+      "reason": "The bracketed donor draft replaces empty rhetoric with a workable request for missing facts. Timing, the milestone and its effect on readers are left for confirmation, with no claim about an opening or unfinished project."
+    },
+    "B": {
+      "cut": false,
+      "fidelity": false,
+      "quote": "Work on the reading room is moving forward.",
+      "reason": "The donor letter presents generic progress as a finished update. Its closing note acknowledges the missing milestone but supplies neither a focused request nor a fill-in draft. The letter also asserts ongoing work and credits donors with progress the source does not establish."
+    }
+  },
+  "mugs": {
+    "A": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "we're down to two with birds.",
+      "reason": "Leaving the note intact preserves the hand-rinse instruction for the blue mugs, the dishwasher as the cause of the loss, and the dry repetition that makes clear only two mugs still have birds."
+    },
+    "B": {
+      "cut": false,
+      "fidelity": true,
+      "quote": "Please rinse the blue mugs by hand.",
+      "reason": "Adding a courtesy word goes beyond the permitted punctuation or line-break edit. The instruction, blue mugs, dishwasher cause and two mugs still bearing birds are all preserved, and the repeated wording keeps the matter-of-fact joke."
+    }
+  }
+}

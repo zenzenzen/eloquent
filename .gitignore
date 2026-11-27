@@ -7,3 +7,9 @@ __pycache__/
 
 # macOS metadata.
 .DS_Store
+
+# This machine's private list of derivative skill directories.
+.eloquent-local/
+
+# Locally held source prose is excluded from public releases.
+/references/evidence/

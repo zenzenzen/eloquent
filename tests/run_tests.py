@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Regression tests for slop_scan.py against the bundled fixtures.
+"""Regression tests for slop_scan.py and the Claude Code render.
 
 The scanner's job is to locate candidates without crying wolf on good prose.
 These tests pin that behavior: they assert the detector still finds the
 constructions it should, and still stays silent on the negative controls.
+
+The render checks run only from a repository checkout, where
+adapters/claude/render.py exists. They pin the adapter contract: the canonical
+SKILL.md stays harness-neutral, the Codex adapter stays in place, and the
+rendered Claude Code copy preserves the canonical text.
 
 Run: python3 tests/run_tests.py
 """
@@ -145,6 +150,93 @@ for label, text in (("empty", ""), ("one char", "x"), ("newlines", "\n\n\n")):
         check(f"{label} input does not crash", True)
     except Exception as exc:  # noqa: BLE001
         check(f"{label} input does not crash", False, repr(exc))
+
+# Each positive control puts the correction after the opening denial.
+print("\nmulti-sentence contrasts")
+for text in (
+        "It's easy to treat that as decoration. It isn't.",
+        "That label isn't just marketing. Origin shapes taste.",
+        "You don't need a lab. You need two coffees.",
+        "You don't need professional equipment, just a little structure.",
+        "You don't need training to taste this. Mostly you need a fair comparison.",
+        "You don't need a lab — you need two coffees.",
+        "The second draft is not simply shorter. It is reorganized around the budget."):
+    report = slop_scan.scan(text)
+    check(f"formulaic-contrast: {text}", "formulaic-contrast" in categories(report),
+          f"got {categories(report)}")
+
+# These nearby constructions express ordinary denials, quantities, or requests.
+for text in ("You don't need a permit for this.",
+             "It isn't clear who signed the form.",
+             "Replace the filter after 10 uses.",
+             "I checked whether the back door was locked. It wasn't.",
+             "If you don't need the receipt, just drop it in the recycling bin.",
+             "You don't need to print your ticket, just show the QR code at the gate.",
+             "You don't need a reservation for lunch. If you need a table for eight or more, call ahead.",
+             "You don't need to bring food. You need to bring water, because the trail has no taps.",
+             "The discount isn't only for students. Staff and retirees qualify too.",
+             "If your sourdough came out flat, it's not just you.",
+             "After a dozen eggs broke on the floor, the store moved the display.",
+             "The engine failed after a hundred miles, so we waited for the tow truck.",
+             "After a couple hundred test runs, the flaky test finally failed on CI.",
+             "After about a dozen meetings, the committee approved the budget.",
+             "Do you need a ride? You don't need to answer now. Do you need anything from the shop?",
+             "The pool is not just for residents on weekends."):
+    check(f"not flagged: {text}", slop_scan.scan(text)["count"] == 0,
+          f"got {[h['match'] for h in slop_scan.scan(text)['hits']]}")
+
+RENDER_PATH = ROOT / "adapters" / "claude" / "render.py"
+OVERLAY_PATH = ROOT / "adapters" / "claude" / "overlay.md"
+if RENDER_PATH.exists() and OVERLAY_PATH.exists():
+    print("\nclaude adapter render")
+    render_spec = importlib.util.spec_from_file_location("render", RENDER_PATH)
+    render = importlib.util.module_from_spec(render_spec)
+    render_spec.loader.exec_module(render)
+    skill_dir = "${CLAUDE_SKILL_DIR}"
+
+    canonical = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    overlay = OVERLAY_PATH.read_text(encoding="utf-8")
+    codex_adapter = ROOT / "agents" / "openai.yaml"
+    check("canonical SKILL.md stays harness-neutral",
+          render.PLACEHOLDER in canonical
+          and skill_dir not in canonical and "$ARGUMENTS" not in canonical)
+    check("codex adapter agents/openai.yaml is still present",
+          codex_adapter.is_file()
+          and "display_name:" in codex_adapter.read_text(encoding="utf-8"))
+
+    rendered = render.render(canonical, overlay)
+    base_fm, base_body = render.split_frontmatter(canonical, "canonical")
+    out_fm, out_body = render.split_frontmatter(rendered, "rendered")
+    check("rendered frontmatter keeps the canonical keys first",
+          out_fm[:len(base_fm)] == base_fm)
+    check("rendered frontmatter adds argument-hint and allowed-tools",
+          any(line.startswith("argument-hint:") for line in out_fm)
+          and any(line.startswith("allowed-tools:")
+                  and f"{skill_dir}/scripts/slop_scan.py" in line
+                  for line in out_fm))
+    check("placeholder becomes ${CLAUDE_SKILL_DIR} in the scan command",
+          render.PLACEHOLDER not in rendered
+          and f"python3 {skill_dir}/scripts/slop_scan.py" in out_body)
+    expected_body = base_body.replace(render.PLACEHOLDER, skill_dir).rstrip("\n")
+    check("canonical body survives verbatim apart from the placeholder",
+          out_body.startswith(expected_body))
+    check("overlay body is appended with the $ARGUMENTS placeholder",
+          "$ARGUMENTS" in out_body[len(expected_body):])
+
+    for label, bad_canonical, bad_overlay in (
+            ("overlay cannot redefine name", canonical, "---\nname: other\n---\n"),
+            ("overlay cannot redefine description", canonical,
+             "---\ndescription: other\n---\n"),
+            ("missing placeholder is an error",
+             canonical.replace(render.PLACEHOLDER, "/elsewhere"), overlay),
+            ("unclosed frontmatter is an error", "---\nname: x\nbody", overlay)):
+        try:
+            render.render(bad_canonical, bad_overlay)
+            check(label, False, "no RenderError raised")
+        except render.RenderError:
+            check(label, True)
+else:
+    print("\nclaude adapter render: skipped (not a repository checkout)")
 
 print(f"\n{checks} checks, {len(failures)} failure(s)")
 sys.exit(1 if failures else 0)

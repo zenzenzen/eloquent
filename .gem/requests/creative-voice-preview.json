@@ -1,0 +1,14 @@
+{
+  "workspace_id": "eloquent",
+  "objective": "Read the archived .7 voice-texture guide only for this explicitly requested preview alongside the current canonical Eloquent entry.",
+  "seed_nodes": [
+    "primary.eloquent",
+    "trial.voice-texture-2026-11-27"
+  ],
+  "mode": "graph",
+  "budget": {
+    "context_tokens": 16000,
+    "max_optional_nodes": 0,
+    "max_optional_depth": 0
+  }
+}

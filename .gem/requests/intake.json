@@ -1,0 +1,13 @@
+{
+  "workspace_id": "eloquent",
+  "objective": "Identify the requested writing or maintenance decision and read the current shared Eloquent instructions.",
+  "seed_nodes": [
+    "primary.eloquent"
+  ],
+  "mode": "graph",
+  "budget": {
+    "context_tokens": 16000,
+    "max_optional_nodes": 0,
+    "max_optional_depth": 0
+  }
+}

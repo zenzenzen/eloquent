@@ -1,0 +1,9 @@
+### Board packet draft
+
+In a single germination trial, 9 of 12 plugs (75%) sprouted in the paper tray by the window, compared with 8 of 12 plugs (67%, rounded) in the plastic tray by the sink. The paper tray had one more sprout. Because the trays were placed in different locations and the trial ran only once, the results do not establish whether tray material affected germination. The team did not record costs.
+
+### Note on claim revisions
+
+- **37.8% boost in viability.** Replaced with the observed sprout counts and germination rates. The records measure sprouting and do not support the claimed viability increase.
+- **61.4% cost reduction.** Removed because the team did not record costs.
+- **“Paper wins. Unconditionally.”** Removed because one trial with trays in different locations cannot establish that paper performs better.

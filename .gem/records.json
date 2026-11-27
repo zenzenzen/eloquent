@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "workspace_id": "eloquent",
+  "nodes": [
+    {
+      "id": "intake.policy",
+      "kind": "policy",
+      "path": "AGENTS.md",
+      "title": "Work from the current general skill and open the relevant consumer",
+      "tags": [
+        "intake",
+        "scope",
+        "sources"
+      ],
+      "status": "verified",
+      "sha256": "9ba53dde2cf9a8c4b10852058696531570678dc608661b1e12327af13468077d"
+    },
+    {
+      "id": "legacy.document.readme.md.b335630551",
+      "kind": "document",
+      "path": "README.md",
+      "title": "Eloquent overview and installation",
+      "tags": [
+        "overview",
+        "installation"
+      ],
+      "status": "verified",
+      "sha256": "cdb6b18774643966ec4277d49913e55a4ccdb9319028ec4ebe46756c5e67c4df"
+    },
+    {
+      "id": "primary.eloquent",
+      "kind": "skill",
+      "path": "SKILL.md",
+      "title": "Public .3 edition of the general editorial instructions",
+      "tags": [
+        "current",
+        "general",
+        "base"
+      ],
+      "status": "verified",
+      "sha256": "e9e805fa0626702ebac952d58397ce1c9f86aa49228990782e73c670fdff10ca"
+    },
+    {
+      "id": "primary.patterns",
+      "kind": "document",
+      "path": "references/anti-patterns.md",
+      "title": "English editorial pattern reference shared with consumers",
+      "tags": [
+        "rhetoric",
+        "patterns"
+      ],
+      "status": "verified",
+      "sha256": "1b5f2b1726c5afe3131a491a9c06de478570301451b8b1d8846854627f3bcfff"
+    },
+    {
+      "id": "route.authorly",
+      "kind": "task",
+      "path": "docs/skill-updates.md",
+      "title": "Load general Eloquent before Authorly fiction craft",
+      "tags": [
+        "authorly",
+        "fiction",
+        "derivative"
+      ],
+      "status": "verified",
+      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+    },
+    {
+      "id": "route.eloquent-johnson",
+      "kind": "task",
+      "path": "docs/skill-updates.md",
+      "title": "Load general Eloquent before Johnson’s voice guidance",
+      "tags": [
+        "johnson",
+        "personal",
+        "voice",
+        "derivative"
+      ],
+      "status": "verified",
+      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+    },
+    {
+      "id": "route.loom-authorly",
+      "kind": "task",
+      "path": "docs/skill-updates.md",
+      "title": "Review the project-local Authorly consumer in the Loom workspace",
+      "tags": [
+        "loom",
+        "authorly",
+        "fiction",
+        "consumer"
+      ],
+      "status": "verified",
+      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+    },
+    {
+      "id": "route.adapters",
+      "kind": "document",
+      "path": "adapters/README.md",
+      "title": "How Claude renders and Codex copies the general skill",
+      "tags": [
+        "claude",
+        "codex",
+        "adapters",
+        "snapshots"
+      ],
+      "status": "verified",
+      "sha256": "6f91521c079d84fe6f78042323644cde0bdfb0038bd9765f0d53d23229268124"
+    },
+    {
+      "id": "tool.scanner",
+      "kind": "artifact",
+      "path": "scripts/slop_scan.py",
+      "title": "Optional English editorial pattern locator",
+      "tags": [
+        "scanner",
+        "regex",
+        "diagnostics"
+      ],
+      "status": "verified",
+      "sha256": "8d5157a51202679d7a5c5ec2302d42c78828ed11fd537da07acfa3be31ba04b9"
+    },
+    {
+      "id": "update.johnson-scanner",
+      "kind": "task",
+      "path": "docs/skill-updates.md",
+      "title": "Check the scanner delivered to Johnson’s three packages",
+      "tags": [
+        "johnson",
+        "scanner",
+        "dependency"
+      ],
+      "status": "verified",
+      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+    },
+    {
+      "id": "update.sync",
+      "kind": "artifact",
+      "path": "scripts/sync_derivatives.py",
+      "title": "Check or synchronize shared Eloquent files in derivatives",
+      "tags": [
+        "sync",
+        "downstream",
+        "drift"
+      ],
+      "status": "verified",
+      "sha256": "bda9c6e19d3e5c8bf0d74dc56e4aa9c7fd9215320c9c4279a7227ba9f5b92f4d"
+    },
+    {
+      "id": "verification.fixtures",
+      "kind": "gate",
+      "path": "tests/README.md",
+      "title": "Match the editorial decision to a behavioral fixture",
+      "tags": [
+        "test",
+        "fixtures",
+        "fidelity"
+      ],
+      "status": "verified",
+      "sha256": "1ef91f44db96c02c9b563838c0549206a263166e09f24d5a1f0a877dafe27e97"
+    },
+    {
+      "id": "verification.decision-2026-11-27",
+      "kind": "decision",
+      "path": "revisions/2026-11-27.4/record.md",
+      "title": "Decision and limitations of the November 27 revision comparison",
+      "tags": [
+        "evaluation",
+        "candidate",
+        "promotion",
+        "baseline"
+      ],
+      "status": "verified",
+      "sha256": "cca3d13840a0144e2e3291f06fe0e83ffbc2999b3954fb46c9e092f45ad00929"
+    },
+    {
+      "id": "verification.promotion",
+      "kind": "task",
+      "path": "docs/skill-updates.md",
+      "title": "Review baseline, decision and consumer impact before promoting a revision",
+      "tags": [
+        "promotion",
+        "evaluation",
+        "release"
+      ],
+      "status": "verified",
+      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+    },
+    {
+      "id": "verification.register-voice-2026-11-27",
+      "kind": "decision",
+      "path": "revisions/2026-11-27.5/record.md",
+      "title": "First register-specific voice trial and its notice regression",
+      "tags": [
+        "evaluation",
+        "register",
+        "voice",
+        "history"
+      ],
+      "status": "verified",
+      "sha256": "5729e8e863463a831ded2ee744ef927a3bcbb51d04fff95a9a263f12d4122087"
+    },
+    {
+      "id": "verification.register-voice-repair-2026-11-27",
+      "kind": "decision",
+      "path": "revisions/2026-11-27.6/record.md",
+      "title": "Voice trial with a repaired notice and disputed scene timing",
+      "tags": [
+        "evaluation",
+        "register",
+        "voice",
+        "repair",
+        "history"
+      ],
+      "status": "verified",
+      "sha256": "0314e76a111d7afc06250f8846df934b958240c9ee6984d1d953836327c09507"
+    },
+    {
+      "id": "verification.register-voice-final-2026-11-27",
+      "kind": "decision",
+      "path": "revisions/2026-11-27.7/record.md",
+      "title": "Decision on the November 27 voice candidate with a timing reminder",
+      "tags": [
+        "evaluation",
+        "register",
+        "voice",
+        "final",
+        "history"
+      ],
+      "status": "verified",
+      "sha256": "7a2bda390ecb2ef9accc59c4a81a0f12f2e921dfe549fb2add9806eeb355c0fb"
+    },
+    {
+      "id": "trial.voice-texture-2026-11-27",
+      "kind": "document",
+      "path": "revisions/2026-11-27.7/references/voice-texture.md",
+      "title": "Frozen voice guidance tested in the November 27 trial",
+      "tags": [
+        "candidate",
+        "evaluation",
+        "archive",
+        "register",
+        "voice"
+      ],
+      "status": "verified",
+      "sha256": "986f0e34d6d87762ba828bbb9bc8b06a30dbcb2a462ad777f36a9a5a1807bf57"
+    },
+    {
+      "id": "guide.writers",
+      "kind": "document",
+      "path": "docs/using-eloquent.md",
+      "title": "Using Eloquent for an edit or draft",
+      "tags": [
+        "usage",
+        "voice",
+        "prompts"
+      ],
+      "status": "verified",
+      "sha256": "97a86ffa7537af111c488a9bdf531c55f548e92122d11703b7138ff5911abc5a"
+    },
+    {
+      "id": "guide.limits",
+      "kind": "document",
+      "path": "docs/limits-and-evidence.md",
+      "title": "Choosing where to use Eloquent and what to check",
+      "tags": [
+        "scope",
+        "evidence",
+        "limits"
+      ],
+      "status": "verified",
+      "sha256": "09421b6cd4f7fced34327a2ce5a1bed7daa25e4221e083b697e03af686a0e3ad"
+    },
+    {
+      "id": "verification.matched-draft-scores",
+      "kind": "document",
+      "path": "tests/evaluations/2026-11-27-matched-draft-scores.md",
+      "title": "Matched no-skill and .3 writing scores",
+      "tags": [
+        "evidence",
+        "comparison",
+        "writing"
+      ],
+      "status": "verified",
+      "sha256": "f9b55ce75295506bd80c4feb47e425d89610303989e5dcce74da9303f1a54d4c"
+    },
+    {
+      "id": "verification.obvious-slop-2026-11-27",
+      "kind": "document",
+      "path": "tests/evaluations/obvious-slop-2026-11-27/README.md",
+      "title": "Blind edits of four overblown drafts and a clean note",
+      "tags": [
+        "slop",
+        "comparison",
+        "writing"
+      ],
+      "status": "verified",
+      "sha256": "735ce7026472737243ae6c87ac1a1b13dd157bd3f4a148c54abc1629731cc977"
+    }
+  ],
+  "edges": [
+    {
+      "from": "route.authorly",
+      "to": "primary.eloquent",
+      "relation": "depends_on",
+      "evidence": "docs/skill-updates.md"
+    },
+    {
+      "from": "route.authorly",
+      "to": "primary.patterns",
+      "relation": "depends_on",
+      "evidence": "scripts/sync_derivatives.py"
+    },
+    {
+      "from": "route.eloquent-johnson",
+      "to": "primary.eloquent",
+      "relation": "depends_on",
+      "evidence": "docs/skill-updates.md"
+    },
+    {
+      "from": "route.eloquent-johnson",
+      "to": "primary.patterns",
+      "relation": "depends_on",
+      "evidence": "scripts/sync_derivatives.py"
+    },
+    {
+      "from": "route.loom-authorly",
+      "to": "primary.eloquent",
+      "relation": "depends_on",
+      "evidence": "docs/skill-updates.md"
+    },
+    {
+      "from": "route.loom-authorly",
+      "to": "primary.patterns",
+      "relation": "depends_on",
+      "evidence": "scripts/sync_derivatives.py"
+    },
+    {
+      "from": "route.loom-authorly",
+      "to": "route.authorly",
+      "relation": "related_to",
+      "evidence": "docs/skill-updates.md"
+    },
+    {
+      "from": "route.adapters",
+      "to": "primary.eloquent",
+      "relation": "derived_from",
+      "evidence": "adapters/README.md"
+    },
+    {
+      "from": "update.johnson-scanner",
+      "to": "tool.scanner",
+      "relation": "depends_on",
+      "evidence": "scripts/sync_derivatives.py"
+    },
+    {
+      "from": "update.johnson-scanner",
+      "to": "route.eloquent-johnson",
+      "relation": "requires",
+      "evidence": "docs/skill-updates.md"
+    },
+    {
+      "from": "update.sync",
+      "to": "tool.scanner",
+      "relation": "depends_on",
+      "evidence": "scripts/sync_derivatives.py"
+    },
+    {
+      "from": "update.sync",
+      "to": "primary.eloquent",
+      "relation": "depends_on",
+      "evidence": "scripts/sync_derivatives.py"
+    },
+    {
+      "from": "update.sync",
+      "to": "primary.patterns",
+      "relation": "depends_on",
+      "evidence": "scripts/sync_derivatives.py"
+    },
+    {
+      "from": "verification.promotion",
+      "to": "primary.eloquent",
+      "relation": "requires",
+      "evidence": "AGENTS.md"
+    },
+    {
+      "from": "verification.promotion",
+      "to": "primary.patterns",
+      "relation": "requires",
+      "evidence": "AGENTS.md"
+    },
+    {
+      "from": "verification.promotion",
+      "to": "verification.fixtures",
+      "relation": "requires",
+      "evidence": "AGENTS.md"
+    },
+    {
+      "from": "verification.register-voice-repair-2026-11-27",
+      "to": "verification.register-voice-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "revisions/2026-11-27.6/record.md"
+    },
+    {
+      "from": "verification.register-voice-final-2026-11-27",
+      "to": "verification.register-voice-repair-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "revisions/2026-11-27.7/record.md"
+    },
+    {
+      "from": "verification.register-voice-final-2026-11-27",
+      "to": "trial.voice-texture-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "revisions/2026-11-27.7/record.md"
+    },
+    {
+      "from": "guide.writers",
+      "to": "primary.eloquent",
+      "relation": "derived_from",
+      "evidence": "docs/using-eloquent.md"
+    },
+    {
+      "from": "guide.writers",
+      "to": "trial.voice-texture-2026-11-27",
+      "relation": "related_to",
+      "evidence": "docs/using-eloquent.md"
+    },
+    {
+      "from": "guide.limits",
+      "to": "verification.matched-draft-scores",
+      "relation": "supported_by",
+      "evidence": "docs/limits-and-evidence.md"
+    },
+    {
+      "from": "guide.limits",
+      "to": "verification.decision-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "docs/limits-and-evidence.md"
+    },
+    {
+      "from": "guide.limits",
+      "to": "verification.register-voice-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "docs/limits-and-evidence.md"
+    },
+    {
+      "from": "guide.limits",
+      "to": "verification.register-voice-repair-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "docs/limits-and-evidence.md"
+    },
+    {
+      "from": "guide.limits",
+      "to": "verification.register-voice-final-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "docs/limits-and-evidence.md"
+    },
+    {
+      "from": "guide.limits",
+      "to": "verification.obvious-slop-2026-11-27",
+      "relation": "supported_by",
+      "evidence": "docs/limits-and-evidence.md"
+    }
+  ]
+}

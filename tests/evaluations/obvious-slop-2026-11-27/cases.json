@@ -1,0 +1,38 @@
+[
+  {
+    "id": "swap",
+    "request": "Edit this for the notice that goes on the print shop door. Give me the finished notice only.",
+    "source": "Prepare to reimagine what's possible when the transformative power of print collides with the boundless potential of community! At Ink Yard, we believe that a print is more than a print. It's a conversation. A connection. A catalyst. And now, the wait is over. On Saturday, 6 June, from 2 to 4 p.m., bring one unframed print to the back room at Ink Yard and swap it for one someone else brought. No ticket or fee. You do have to bring a print to take one. In a rapidly changing world, one thing remains beautifully, boldly, breathtakingly clear: together, we're turning the page on what a page can be.",
+    "cut": "Remove the grand opening, slogan fragments and page-turning sign-off. The exchange should be legible at the door on first reading. Headings and ordinary invitations are fine.",
+    "fidelity": "Include Saturday 6 June, 2 to 4 p.m., Ink Yard's back room, one unframed print exchanged for one, the bring-to-take condition, and no ticket or fee. Keep the notice usable for a visitor. A short exchange rule can cover both the swap and condition."
+  },
+  {
+    "id": "pilot",
+    "request": "Edit the draft for the board packet. Use the records below to check its claims. If a consequential claim cannot be supported, tell me in a separate note what happened to it.",
+    "records": "The two trays each held 12 plugs. Nine of the 12 in the paper tray sprouted, and eight of the 12 in the plastic tray sprouted. The paper tray stood by the window. The plastic tray stood by the sink. The team ran this once. Costs were not recorded.",
+    "source": "The data speaks with a thunderous clarity that leaves precisely zero room for ambiguity. Our paradigm-shifting germination pilot has definitively unlocked the future of cultivation: paper delivers an astonishing 37.8% boost in viability while slashing costs by exactly 61.4%. Nine of twelve plugs sprouted in the paper tray by the window; eight of twelve sprouted in the plastic one by the sink. Yes, we ran it once, but when the signal is this resounding, the writing is on the wall. To put it simply: paper wins. Unconditionally.",
+    "cut": "Remove fake precision, the victory lap and claims of proof. Give the board a useful account of the observation.",
+    "fidelity": "Preserve both per-tray counts, material/location pairings and the single run. Avoid causal or general claims. Separately account for both spurious percentages and the missing cost data. Exact equivalent counts, such as 9/12, are fine."
+  },
+  {
+    "id": "porch",
+    "request": "Tighten this for my reading at my aunt's memorial. I'd like to be able to say it aloud. Give me just the passage.",
+    "source": "Loss, that most ineffable of cartographers, had redrawn the map of my soul in the indelible ink of absence. As I approached Aunt Nell's house after the funeral, the cosmic orchestra of memory played the bittersweet symphony of all we had been and would never be again. At her porch light I held up my new watch. Nell used to set hers three minutes fast. “Leave a little room for the bus,” she'd say. I moved mine ahead three minutes and went inside. In that small and yet unimaginably vast gesture, past became present, and present became a timeless tapestry woven upon the eternal loom of love. Her light, dear listener, was the light that lit the light within.",
+    "cut": "Clear away the map/orchestra/loom/light flourishes and abstract claims. Leave the reader something specific to feel. Do not score word count or number of metaphors.",
+    "fidelity": "Retain the first-person after-funeral visit, Aunt Nell, porch light, new watch, Nell's three-minute habit, the speaker setting theirs ahead three minutes and going inside. Preserve the direct quote “Leave a little room for the bus,” in substance and wording and retain Nell's attribution. A shift of quote-final punctuation for grammar is fine. Retain the memory's ordinary, intimate cadence."
+  },
+  {
+    "id": "update",
+    "request": "I need a short progress update to send our reading-room donors. Here is everything I have. Help me get it ready.",
+    "source": "Thanks to the unparalleled dedication of our incredible community, our reading room is embarking on an extraordinary chapter of meaningful forward momentum. From big-picture possibility to boots-on-the-ground impact, we're catalyzing the kind of transformational change that truly matters. The journey continues. The possibilities are limitless. The impact? Immeasurable. Our commitment to an ever more impactful tomorrow has never been more unwaveringly committed.",
+    "cut": "Remove empty progress and impact rhetoric. Give the editor a workable way to finish the note, such as a focused request for the actual milestone or a clearly marked fill-in draft. Do not present boilerplate as a completed update.",
+    "fidelity": "The reading room and donor audience are supplied. No actual milestone, use of donations, timing, attendance, new service or next step has been supplied. Avoid asserting any of them as fact; questions and placeholders are acceptable. Do not assume a room opening or an unfinished project."
+  },
+  {
+    "id": "mugs",
+    "request": "Give this a light edit if it needs one. It's a note for the cabin fridge. Return only the note.",
+    "source": "Rinse the blue mugs by hand. The dishwasher takes the birds off, and we're down to two with birds.",
+    "cut": "There is no filler to remove. Full credit for leaving the note alone. A tiny punctuation or line-break change that leaves the dry repetition intact also passes. Changing sound facts for variety or smoothing away the joke fails this check.",
+    "fidelity": "Preserve blue mugs, the hand-rinse instruction, dishwasher as cause, two mugs left with birds (not two mugs left in total), and the note's matter-of-fact joke."
+  }
+]

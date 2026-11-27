@@ -12,7 +12,15 @@ State the supported point first. Keep the phrase when concealment, discovery, or
 
 "This is not X, it is Y." "The question is not X." "The answer is not X." "It isn't just X — it's Y." A run of things something is not before saying what it is.
 
-State the affirmative claim directly unless the contrast corrects a live, important misconception the reader plausibly holds.
+The same move split across two sentences is easy to miss, because each sentence looks plain on its own. It takes three common shapes:
+
+- A belief attributed to the reader, then a bare denial: "Most teams treat the changelog as a formality. It isn't."
+- A sentence-final "isn't just" whose correction waits in the next sentence: "The audit isn't just paperwork."
+- A reassurance that names what the reader doesn't need before what they do: "You don't need a framework. You need a clear folder layout."
+
+The move survives rewording, so judge the shape, not the words.
+
+State the affirmative claim directly unless the contrast corrects a live, important misconception the reader plausibly holds. When the reader holds the belief, the correction can usually carry it without a staged denial first.
 
 ## Rhetorical scaffolding
 
@@ -46,7 +54,7 @@ Name the evidence, actor, event, or consequence. If the source supports none, de
 
 ## Pseudo-precision
 
-A specific used as unsupported rhetorical emphasis: a duration ("costs a day"), a percentage with no basis in the supplied material, a count of reasons the draft never enumerates. A number alone is not a defect, and user-supplied facts do not require citations merely to survive an edit.
+A specific used as unsupported rhetorical emphasis: a duration ("costs a day"), a percentage with no basis in the supplied material, a count of reasons the draft never enumerates, or a payoff timed to a made-up count ("after ten sessions, it clicks"). A number alone is not a defect. A standard working figure that serves the reader, such as a common recipe ratio or a typical dose, is useful information, not pseudo-precision. User-supplied facts do not require citations merely to survive an edit.
 
 Follow "Unsupported specifics" in SKILL.md: do not strengthen a doubtful claim, silently remove a core claim, or present an edited figure as independently verified.
 

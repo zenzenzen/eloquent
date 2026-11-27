@@ -1,0 +1,13 @@
+{
+  "workspace_id": "eloquent",
+  "objective": "Review whether a change to the general Eloquent skill earned promotion, which evidence supports the decision, and how the shared files reach affected consumers.",
+  "seed_nodes": [
+    "verification.promotion"
+  ],
+  "mode": "graph",
+  "budget": {
+    "context_tokens": 16000,
+    "max_optional_nodes": 0,
+    "max_optional_depth": 0
+  }
+}

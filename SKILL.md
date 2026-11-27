@@ -1,6 +1,8 @@
 ---
 name: eloquent
 description: Edit and draft general prose that sounds natural, direct, and specific rather than formulaic or AI-generated. Use for emails, essays, blog posts, newsletters, narrative documents, and public-facing copy when the user asks to remove AI slop, cut filler, improve flow, make writing sound human, tighten a draft, or preserve a personal voice. Do not use for manuals, API documentation, READMEs, runbooks, error messages, or code comments — use anti-slop-technical-writing for technical instructions.
+metadata:
+  revision: "2026-11-27.3-public.1"
 ---
 
 # Eloquent Writing
@@ -61,6 +63,16 @@ Keep it when removal loses something the reader needs:
 - Use fragments and grammar bends as emphasis, not as the default cadence. Surround a short punch with enough longer movement for it to land.
 - Read transitions aloud. Each paragraph should feel like the speaker noticed what the audience would ask next.
 
+## Narrative continuity and force
+
+For fiction or scene-based prose, read [narrative-causality-and-voice.md](references/narrative-causality-and-voice.md) when revising causality, callbacks, character reactions, or voice. It includes invented before/after examples and distinguishes explicit writer corrections from proposed editorial heuristics. Use its reasoning in other work without importing its world, plot, or character register.
+
+Before polishing a consequential beat, establish who acts, what they act on, where it is, what enables the action, and what changes. Check what each character can know at that moment. A later reaction cannot supply its own missing trigger. Re-anchor an ambiguous name or object with a short role or location cue; naming a magical connection does not explain why it works. Keep uncertainty about motives where the source leaves it open.
+
+Explanatory detail can carry suspense, authority, or emotion. Do not cut a prerequisite, a character's interpretation, or an intentional aside merely to tighten the prose. Compare both continuity and force: a mechanically accurate summary can still fail by deleting attitude, anticipation, cadence, or an unresolved emotional question. Restore the specific function lost, not ornamental padding.
+
+Keep narrator, focal character, and speakers distinct. Confidence in one's own skill can coexist with shock, suspicion, or doubt about another person's reasons. A blunt aside, formal line, or fragment is available where the supplied voice earns it; none becomes the mandatory voice of the whole cast. Later copied text does not by itself cancel an explicit earlier objection to that text. Preserve the evidence and resolve the conflict visibly.
+
 ## Editing workflow
 
 1. Infer the reader, purpose, register, and requested edit depth from the material. Identify the claims that must remain true.
@@ -76,9 +88,10 @@ When asked to write rather than revise:
 
 1. Use the context to establish the reader, purpose, register, and supplied facts. Draft what those facts support. Omit nonessential unknowns or use clear placeholders when a template is useful; ask a focused question only when missing information would materially change the piece and cannot be worked around.
 2. Choose an opening suited to the purpose: the request or outcome, or a supported moment, action, observation, or familiar scene.
-3. Write the plainest version that makes the point. Let each transition answer the audience's likely next reaction.
+3. Make the meaning clear in the intended register. Let each transition answer the audience's likely next reaction. Plainness is not a separate target when the supplied voice calls for formality, wit, density, or heightened feeling.
 4. Add rhythm afterward. Reserve short standalone sentences and fragments for moments that deserve emphasis.
-5. Run the deletion test, then check every assertion and commitment against the supplied facts. First drafts generate their own scaffolding.
+5. Read [anti-patterns.md](references/anti-patterns.md) and review the draft against it. Run the deletion test on every match, then check every assertion and commitment against the supplied facts. First drafts generate their own scaffolding.
+6. Return the piece itself. Do not follow it with a note that summarizes your choices, explains your hedging, offers to adapt the piece, or reports its length. Add a note only for a trigger in Boundaries, and keep it to that point. Never report your own draft's length without counting it. This rule is about describing your output; it does not limit the facts, quantities, or measurements the piece itself should give.
 
 ## When removing slop empties the draft
 
@@ -112,4 +125,4 @@ It also accepts stdin and `--json`. It scans English prose heuristically, skips 
 - Act as an editor, not an AI detector, and not a tool for concealing authorship.
 - Never fabricate experience, evidence, quotation, or detail to make writing sound more human.
 - Do not replace a supplied voice with a generic "natural" voice.
-- Return the requested draft. Explain editorial choices when the user asks, when you removed something contestable, or when a factual gap needs attention.
+- Return the requested draft. Explain editorial choices only when the user asks, when you removed something contestable, or when a factual gap needs attention.

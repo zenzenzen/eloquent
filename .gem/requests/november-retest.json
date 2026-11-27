@@ -1,0 +1,14 @@
+{
+  "workspace_id": "eloquent",
+  "objective": "Review the November 27 retest decision alongside the current Eloquent entry and general promotion checks.",
+  "seed_nodes": [
+    "verification.promotion",
+    "verification.decision-2026-11-27"
+  ],
+  "mode": "graph",
+  "budget": {
+    "context_tokens": 16000,
+    "max_optional_nodes": 0,
+    "max_optional_depth": 0
+  }
+}

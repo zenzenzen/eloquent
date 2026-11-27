@@ -1,0 +1,2 @@
+# Preserve final model answers, including Markdown line breaks, byte for byte.
+tests/evaluations/**/results/writers/*/*.txt -text whitespace=-blank-at-eol

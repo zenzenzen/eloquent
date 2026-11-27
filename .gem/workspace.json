@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "workspace_id": "eloquent",
+  "mandatory": [
+    "intake.policy"
+  ],
+  "sources": [
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "references/anti-patterns.md",
+    "docs/skill-updates.md",
+    "adapters/README.md",
+    "scripts/slop_scan.py",
+    "scripts/sync_derivatives.py",
+    "tests/README.md",
+    "revisions/2026-11-27.4/record.md",
+    "revisions/2026-11-27.5/record.md",
+    "revisions/2026-11-27.6/record.md",
+    "revisions/2026-11-27.7/record.md",
+    "revisions/2026-11-27.7/references/voice-texture.md",
+    "docs/using-eloquent.md",
+    "docs/limits-and-evidence.md",
+    "tests/evaluations/2026-11-27-matched-draft-scores.md",
+    "tests/evaluations/obvious-slop-2026-11-27/README.md"
+  ]
+}

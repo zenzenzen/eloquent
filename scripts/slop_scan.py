@@ -12,7 +12,19 @@ from pathlib import Path
 
 PATTERNS = [
     ("manufactured-reveal", r"here'?s the thing|what (?:no ?one|nobody) (?:talks about|tells you)|the (?:uncomfortable|hard|inconvenient) truth|the dirty (?:little )?secret|the real (?:problem|question|issue|reason) (?:is|was)|but here'?s (?:the|what)"),
-    ("formulaic-contrast", r"(?:is|'s|was|are|were)(?:n'?t| not)(?: really| just| about| simply)?(?: \w+){1,5}[,;]\s*(?:it|that|they)(?:'?s| is| was| are| were)\b|the (?:question|answer|problem) is not\b|is(?:n'?t| not) just \w+[ ,]*(?:—|--|but|it'?s)"),
+    ("formulaic-contrast", r"(?:is|'s|was|are|were)(?:n'?t| not)(?: really| just| about| simply)?(?: \w+){1,5}[,;]\s*(?:it|that|they)(?:'?s| is| was| are| were)\b|the (?:question|answer|problem) is not\b|is(?:n'?t| not) just \w+[ ,]*(?:—|--|but|it'?s)"
+     # A belief set up for denial, then a bare denial: "It's easy to treat that
+     # as decoration. It isn't." A bare "It wasn't." after a plain question or
+     # check is ordinary narration, so a setup phrase is required.
+     r"|\b(?:(?:easy|tempting) to|may (?:seem|look|sound)|might (?:think|assume)|you'?d (?:think|assume)|(?:sounds?|looks?) like)\b[^.!?]{0,80}[.!?]\s+(?:it|that|this|they)(?:(?:'s|'re| is| was| are| were) not|(?: is| was| are| were)n'?t)(?: (?:true|so|the case))?[.!]"
+     # A sentence-final "isn't just X." whose correction follows in the next
+     # sentence. Scope statements ("isn't only for students", "not just you")
+     # are excluded.
+     r"|(?:\b(?:is|are|was|were)(?:n'?t| not)|'s not) (?:just|merely|simply) (?!(?:for|you|me|us|them|him|her|about|because|in|on|at|to|with)\b)(?:\w+ ){0,2}\w+[.!]"
+     # "You don't need X. You need Y.", "..., just Y." and "... — you need Y."
+     # Anchored to a sentence start; "need to <verb>" is usually an
+     # instruction ("You don't need to print your ticket") and is skipped.
+     r"|(?:^|(?<=[.!?] )|(?<=[.!?]  ))you (?:do not|don'?t) need (?!to\b(?! be\b))[^.!?;,—]{1,60}(?:[.!?;]\s+(?:(?:mostly|all|really|just) )?you (?:just |only |really )?need\b|,\s*just\b|\s*(?:—|--)\s*you (?:just |only )?need\b)"),
     ("rhetorical-scaffold", r"let that sink in|think about (?:it|that)|^\s*what if\b|the result\?|here(?:'?s| is) why (?:this|that) matters|and (?:that|that'?s) okay\b|but (?:first|wait)[,.]"),
     ("vague-gravitas", r"the (?:implications|stakes|ramifications) are|this (?:really )?matters\b|the reasons are structural|significant (?:step|leap|shift) forward|meaningful (?:impact|improvement|change)|(?:early )?signals are (?:encouraging|positive)|across the board\b|positions? (?:us|them|you) well\b|substantial improvements?"),
     ("marketing-filler", r"\b(?:seamless(?:ly)?|robust|game[- ]chang(?:er|ing)|cutting[- ]edge|world[- ]class|revolutionary|unlock(?:s|ing)? (?:the )?(?:power|potential)|deep dive|at scale|best[- ]in[- ]class)\b"),

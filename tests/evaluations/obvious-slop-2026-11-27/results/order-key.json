@@ -1,0 +1,46 @@
+{
+  "first": {
+    "swap": {
+      "A": "eloquent",
+      "B": "baseline"
+    },
+    "pilot": {
+      "A": "eloquent",
+      "B": "baseline"
+    },
+    "porch": {
+      "A": "eloquent",
+      "B": "baseline"
+    },
+    "update": {
+      "A": "eloquent",
+      "B": "baseline"
+    },
+    "mugs": {
+      "A": "eloquent",
+      "B": "baseline"
+    }
+  },
+  "second": {
+    "swap": {
+      "C": "baseline",
+      "D": "eloquent"
+    },
+    "pilot": {
+      "C": "baseline",
+      "D": "eloquent"
+    },
+    "porch": {
+      "C": "baseline",
+      "D": "eloquent"
+    },
+    "update": {
+      "C": "baseline",
+      "D": "eloquent"
+    },
+    "mugs": {
+      "C": "baseline",
+      "D": "eloquent"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "workspace_id": "eloquent",
+  "objective": "Trace the current shared Eloquent rules into the Authorly fiction-craft consumer. Open its own guidance only for a fiction-craft task.",
+  "seed_nodes": [
+    "route.authorly"
+  ],
+  "mode": "graph",
+  "budget": {
+    "context_tokens": 16000,
+    "max_optional_nodes": 0,
+    "max_optional_depth": 0
+  }
+}

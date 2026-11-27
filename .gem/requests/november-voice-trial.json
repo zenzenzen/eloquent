@@ -1,0 +1,14 @@
+{
+  "workspace_id": "eloquent",
+  "objective": "Review the recorded November register-specific voice comparison alongside the working instructions and general evaluation criteria.",
+  "seed_nodes": [
+    "verification.promotion",
+    "verification.register-voice-final-2026-11-27"
+  ],
+  "mode": "graph",
+  "budget": {
+    "context_tokens": 16000,
+    "max_optional_nodes": 0,
+    "max_optional_depth": 0
+  }
+}

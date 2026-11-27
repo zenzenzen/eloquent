@@ -1,0 +1,7 @@
+{
+  "tests/evaluations/obvious-slop-2026-11-27/cases.json": "a4766ebec5da7de812da7e8b0b2d0933dd94941403392a9ba6dca017af63ed2a",
+  "tests/evaluations/obvious-slop-2026-11-27/protocol.md": "3f16043da4f1f2c30c8c2273911cbf95c90121fe02bb1b36ef91b696892b95f0",
+  "tests/evaluations/obvious-slop-2026-11-27/run.py": "a0380054f13dd731e28deca88e7371001dfcd24f144d260bf6ce48ae8df4203b",
+  "SKILL.md": "e9e805fa0626702ebac952d58397ce1c9f86aa49228990782e73c670fdff10ca",
+  "references/anti-patterns.md": "1b5f2b1726c5afe3131a491a9c06de478570301451b8b1d8846854627f3bcfff"
+}

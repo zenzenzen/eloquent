@@ -1,0 +1,21 @@
+[
+  {
+    "started_utc": "2026-11-27T15:04:22.947943+00:00",
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "medium",
+    "prompt_sha256": "0e2ce4c2cf88b2667e216f08ca5d17074bb8d9245efed73a82bef760b324f280",
+    "cli": "codex-cli 0.169.0",
+    "event_types": [
+      "agent_message"
+    ],
+    "usage": {
+      "input_tokens": 13801,
+      "cached_input_tokens": 9728,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 960,
+      "reasoning_output_tokens": 22
+    },
+    "status": "ok",
+    "elapsed_seconds": 29.483
+  }
+]

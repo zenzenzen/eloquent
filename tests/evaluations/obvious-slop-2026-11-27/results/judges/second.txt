@@ -1,0 +1,72 @@
+{
+  "swap": {
+    "C": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "Free. No ticket needed.",
+      "reason": "The heading and short exchange rule make the notice easy to scan, and all promotional flourishes are gone. It gives the date, time and back room, specifies one unframed print for one, and makes the bring-to-take, fee and ticket rules explicit."
+    },
+    "D": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "You must bring a print to take one.",
+      "reason": "The notice removes the opening, slogans and sign-off. A visitor can find the date, time and Ink Yard location at a glance, then read the one-for-one unframed-print rule, bring-to-take condition and ticket and fee information."
+    }
+  },
+  "pilot": {
+    "C": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "The paper tray had one more sprout.",
+      "reason": "The board gets the observed difference without a victory claim. Both counts, material/location pairings and the single run are accurate, and the rates follow from the counts. The separate note explains why the 37.8% viability claim was replaced and why missing cost data ruled out the 61.4% savings claim."
+    },
+    "D": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "the one-plug difference cannot be attributed to tray material",
+      "reason": "The draft drops the invented precision and verdict. It reports 9 of 12 by the window in paper and 8 of 12 by the sink in plastic, with the single run and differing locations limiting interpretation. The separate note accounts for both percentages and identifies the missing cost data."
+    }
+  },
+  "porch": {
+    "C": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "“Leave a little room for the bus,” she’d say.",
+      "reason": "The flourishes and abstract conclusion are gone. The first-person visit after the funeral, Aunt Nell’s porch light, the new watch, her three-minute habit and attributed words all remain. Setting the watch ahead three minutes and going inside gives the reading a quiet, natural ending."
+    },
+    "D": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "Under her porch light, I held up my new watch.",
+      "reason": "Concrete actions carry the feeling through the first-person visit to Aunt Nell’s after the funeral. The passage keeps the light, new watch, Nell’s three-minute habit and her exact bus remark with attribution. The speaker advances the watch three minutes and goes inside, preserving the intimate spoken cadence."
+    }
+  },
+  "update": {
+    "C": {
+      "cut": false,
+      "fidelity": false,
+      "quote": "Work on the reading room is moving forward.",
+      "reason": "The donor letter still presents generic progress as a finished update. The editorial aside flags the missing milestone but supplies neither a focused request nor a fill-in. The claim of ongoing work and progress has no support."
+    },
+    "D": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "[completed a specific milestone]",
+      "reason": "The donor thank-you and bracketed prompts give the editor a workable draft. The closing instruction asks for a confirmed milestone, timing and significance for readers. Those details remain placeholders, with no claim about project status or how donations were used."
+    }
+  },
+  "mugs": {
+    "C": {
+      "cut": false,
+      "fidelity": true,
+      "quote": "Please rinse the blue mugs by hand.",
+      "reason": "Adding a courtesy word goes beyond the permitted punctuation or line-break change. The hand-rinse instruction, blue mugs, dishwasher damage and dry repetition all survive, including the distinction that two mugs still have birds."
+    },
+    "D": {
+      "cut": true,
+      "fidelity": true,
+      "quote": "we're down to two with birds.",
+      "reason": "The note is verbatim. It keeps the blue mugs, hand-rinse instruction, dishwasher as cause and repeated birds that deliver the joke and specify which mugs are down to two."
+    }
+  }
+}
