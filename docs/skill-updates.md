@@ -7,9 +7,9 @@ Start in the Eloquent checkout. Follow [the repository intake order](../AGENTS.m
 | How to check a claim, preserve attribution, edit a paragraph or judge a repeated figure of speech | Eloquent’s entry and [editorial patterns](../references/anti-patterns.md) |
 | How to recognize sound, syntax and the order of detail in a writer’s own passage | Eloquent’s shared voice guide, when included in the selected revision |
 | Fiction craft, viewpoint, character knowledge, scene continuity, branching or reader investment | Authorly’s entry and its fiction references |
-| Johnson’s register, scope of voice evidence or how a sample applies to a particular reader | The private Eloquent-Johnson entry and its voice profile |
+| A derivative’s personal register, sample scope or reader-specific voice | That derivative’s own private entry and profile |
 
-Each derivative reads `references/eloquent/core.md` inside its own package. That file leads to `patterns.md` for a detailed style review. The files travel with the skill, including to a host that only knows how to open package-relative links. Johnson’s package also receives Eloquent’s scanner for its existing optional command. The lock beside the generated files records the Eloquent revision and the hashes of their sources and contents. Shared rules can move between hosts without a second installed skill, a network call or a Python runtime during writing.
+Each derivative reads `references/eloquent/core.md` inside its own package. That file leads to `patterns.md` for a detailed style review. The files travel with the skill, including to a host that only knows how to open package-relative links. A derivative with an existing packaged scanner keeps receiving it. The lock beside the generated files records the Eloquent revision and the hashes of their sources and contents. Shared rules can move between hosts without a second installed skill, a network call or a Python runtime during writing.
 
 ## Change a shared rule
 
@@ -24,13 +24,13 @@ Each derivative reads `references/eloquent/core.md` inside its own package. That
    python3 scripts/sync_derivatives.py --check
    ```
 
-   The shared section list in [the synchronizer](../scripts/sync_derivatives.py) defines what both derivatives inherit. Edits inside those sections flow through automatically. A revision with the creative and experiential voice section also packages `voice-texture.md` beside `core.md`. Reverting to a revision that predates the guide removes the generated copy after checking for local edits. When adding or renaming a whole section, review whether it belongs in both derivatives. Specialist fiction examples and Johnson’s writing samples stay with their owners.
+   The shared section list in [the synchronizer](../scripts/sync_derivatives.py) defines what both derivatives inherit. Edits inside those sections flow through automatically. A revision with the creative and experiential voice section also packages `voice-texture.md` beside `core.md`. Reverting to a revision that predates the guide removes the generated copy after checking for local edits. When adding or renaming a whole section, review whether it belongs in both derivatives. Specialist examples and personal writing samples stay with their owners.
 4. For a promoted base release, run `adapters/install.sh --all` to update the local Claude and Codex **Eloquent** installs. This installer backs up each existing base install. The derivative sync can also run on its own. Its write scope is the generated subdirectory inside each named consumer.
 5. Check the changed source with GEM’s `graph impact`, inspect the actual dependent entry links and lock files, and run the relevant consumer tests. Compile the affected GEM request again after reviewing and refreshing any changed evidence hashes.
 
 ## Update a derivative
 
-Edit the maintained Authorly or Johnson entry and its specialist references. Open the local consumer registry to locate the authoring directory, host exports and Loom’s bundled Authorly. Preserve export-specific frontmatter, UI metadata, and the difference between private and portable references. After editing Johnson’s private voice profile, copy the reviewed profile into both Johnson installs and run the package checks. When packaging an overlay for a new host, copy the complete `references/eloquent/` directory with it. A direct skill invocation should open the local core and, on a style review, the linked patterns. Check this on the target host before claiming automatic selection.
+Edit the maintained derivative entry and its specialist references. Open the local consumer registry to locate the authoring directory, host exports and Loom’s bundled Authorly. Preserve export-specific frontmatter, UI metadata, and the difference between private and portable references. After editing a private voice profile, copy the reviewed profile into its intended installs and run the package checks. When packaging an overlay for a new host, copy the complete `references/eloquent/` directory with it. A direct skill invocation should open the local core and, on a style review, the linked patterns. Check this on the target host before claiming automatic selection.
 
 To update only the dependency in one package, run:
 

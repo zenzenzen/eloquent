@@ -156,7 +156,7 @@ hint. [adapters/README.md](adapters/README.md) explains the layout.
 
 ## Work on a shared rule or a derivative
 
-Start with [the GEM intake order](AGENTS.md). Authorly keeps its fiction-specific instructions and Eloquent-Johnson keeps its private voice profile. Both read a packaged dependency generated from this checkout. The [update workflow](docs/skill-updates.md) covers blind testing, selecting a revision, refreshing consumers and checking the resulting files.
+Start with [the GEM intake order](AGENTS.md). A derivative skill can keep its own register or fiction guidance while reading a packaged dependency generated from this checkout. The [update workflow](docs/skill-updates.md) covers blind testing, selecting a revision, refreshing consumers and checking the resulting files.
 
 ## Included tools and checks
 

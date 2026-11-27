@@ -3,7 +3,7 @@
 ## Request
 
 Update this email: the confirmed count is now 24 responses as of Thursday.
-Use conventional capitalization and sign off as Johnson. Keep the conclusion
+Use conventional capitalization and sign off with my full name, Jamie Chen. Keep the conclusion
 tentative and preserve Ari's exact words. Return only the email.
 
 ## Draft
@@ -15,4 +15,4 @@ rest of the team. you wrote, "Please keep the pilot open."
 
 i'll send the next update on Monday.
 
-J
+Jamie Chen

@@ -13,7 +13,7 @@
         "sources"
       ],
       "status": "verified",
-      "sha256": "9ba53dde2cf9a8c4b10852058696531570678dc608661b1e12327af13468077d"
+      "sha256": "0f8d59688faca7f644890dd55baeca0dfbcec2ce013aed19d5e2ed6f186a5c9f"
     },
     {
       "id": "legacy.document.readme.md.b335630551",
@@ -25,7 +25,7 @@
         "installation"
       ],
       "status": "verified",
-      "sha256": "cdb6b18774643966ec4277d49913e55a4ccdb9319028ec4ebe46756c5e67c4df"
+      "sha256": "71c4ea73c5d7c3ee6a13d3245e1b6620944036b82997e6cbff9ea42efbe50861"
     },
     {
       "id": "primary.eloquent",
@@ -63,21 +63,20 @@
         "derivative"
       ],
       "status": "verified",
-      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
     },
     {
-      "id": "route.eloquent-johnson",
+      "id": "route.personal-derivative",
       "kind": "task",
       "path": "docs/skill-updates.md",
-      "title": "Load general Eloquent before Johnson’s voice guidance",
+      "title": "Load general Eloquent before a private derivative’s voice guidance",
       "tags": [
-        "johnson",
+        "derivative",
         "personal",
-        "voice",
-        "derivative"
+        "voice"
       ],
       "status": "verified",
-      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
     },
     {
       "id": "route.loom-authorly",
@@ -91,7 +90,7 @@
         "consumer"
       ],
       "status": "verified",
-      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
     },
     {
       "id": "route.adapters",
@@ -121,17 +120,17 @@
       "sha256": "8d5157a51202679d7a5c5ec2302d42c78828ed11fd537da07acfa3be31ba04b9"
     },
     {
-      "id": "update.johnson-scanner",
+      "id": "update.derivative-scanner",
       "kind": "task",
       "path": "docs/skill-updates.md",
-      "title": "Check the scanner delivered to Johnson’s three packages",
+      "title": "Check the scanner delivered to a derivative’s packages",
       "tags": [
-        "johnson",
+        "derivative",
         "scanner",
         "dependency"
       ],
       "status": "verified",
-      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
     },
     {
       "id": "update.sync",
@@ -144,7 +143,7 @@
         "drift"
       ],
       "status": "verified",
-      "sha256": "bda9c6e19d3e5c8bf0d74dc56e4aa9c7fd9215320c9c4279a7227ba9f5b92f4d"
+      "sha256": "efb3af6561461441f4234b0e4102346eae738fd2c37119176b6f41b82e3b455f"
     },
     {
       "id": "verification.fixtures",
@@ -184,7 +183,7 @@
         "release"
       ],
       "status": "verified",
-      "sha256": "c09d31d4ba2c65ae3e33c51599c866e2867dd9e9218e15d38ab0c7ddc3138f7b"
+      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
     },
     {
       "id": "verification.register-voice-2026-11-27",
@@ -312,13 +311,13 @@
       "evidence": "scripts/sync_derivatives.py"
     },
     {
-      "from": "route.eloquent-johnson",
+      "from": "route.personal-derivative",
       "to": "primary.eloquent",
       "relation": "depends_on",
       "evidence": "docs/skill-updates.md"
     },
     {
-      "from": "route.eloquent-johnson",
+      "from": "route.personal-derivative",
       "to": "primary.patterns",
       "relation": "depends_on",
       "evidence": "scripts/sync_derivatives.py"
@@ -348,14 +347,14 @@
       "evidence": "adapters/README.md"
     },
     {
-      "from": "update.johnson-scanner",
+      "from": "update.derivative-scanner",
       "to": "tool.scanner",
       "relation": "depends_on",
       "evidence": "scripts/sync_derivatives.py"
     },
     {
-      "from": "update.johnson-scanner",
-      "to": "route.eloquent-johnson",
+      "from": "update.derivative-scanner",
+      "to": "route.personal-derivative",
       "relation": "requires",
       "evidence": "docs/skill-updates.md"
     },

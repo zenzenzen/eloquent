@@ -58,8 +58,8 @@ class DependencyTests(unittest.TestCase):
     def test_texture_projects_verbatim_into_both_existing_package_shapes(self):
         (self.repo / "scripts").mkdir()
         (self.repo / "scripts/slop_scan.py").write_text("def scan(text): return []\n")
-        baseline = {name: sync.shared_files(self.repo, with_scanner=name == "eloquent-johnson")
-                    for name in ("authorly", "eloquent-johnson")}
+        baseline = {name: sync.shared_files(self.repo, with_scanner=name == "personal-editor")
+                    for name in ("authorly", "personal-editor")}
         texture = self.add_texture()
         for name, old in baseline.items():
             with self.subTest(name=name):
@@ -68,7 +68,7 @@ class DependencyTests(unittest.TestCase):
                 (root / "SKILL.md").write_text(f"---\nname: {name}\n---\n[core]({sync.LINK})\n")
                 sync.update(root, old)
                 self.assertNotIn(sync.VOICE_FILE, old)
-                new = sync.shared_files(self.repo, with_scanner=name == "eloquent-johnson")
+                new = sync.shared_files(self.repo, with_scanner=name == "personal-editor")
                 core = new["core.md"].decode()
                 self.assertIn("For creative prose that benefits from a sound check", core)
                 self.assertIn("](voice-texture.md)", core)
@@ -123,8 +123,8 @@ class DependencyTests(unittest.TestCase):
         self.assertFalse(sync.inspect_consumer(self.root, newer).changed)
         self.assertEqual(self.overlay.read_bytes(), original)
 
-    def test_johnson_upgrades_existing_receipt_with_scanner(self):
-        self.overlay.write_text("---\nname: eloquent-johnson\n---\n[core](references/eloquent/core.md)\n")
+    def test_personal_derivative_upgrades_existing_receipt_with_scanner(self):
+        self.overlay.write_text("---\nname: personal-editor\n---\n[core](references/eloquent/core.md)\n")
         sync.update(self.root, self.package)
         self.assertFalse((self.target / "slop_scan.py").exists())
         (self.repo / "scripts").mkdir()

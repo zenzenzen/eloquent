@@ -13,3 +13,8 @@ __pycache__/
 
 # Locally held source prose is excluded from public releases.
 /references/evidence/
+
+# Local personal derivatives and voice material.
+/eloquent-*/
+/skills/
+/references/*-voice.md

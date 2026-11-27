@@ -19,10 +19,8 @@ FILES = ("core.md", "patterns.md")
 VOICE_SECTION = "Voice in creative and experiential prose"
 VOICE_FILE = "voice-texture.md"
 RECEIPT = "lock.json"
-NAMES = {"eloquent-johnson", "authorly"}
-
-# Authorly owns scene mechanics and examples. Both derivatives inherit prose
-# workflows and add their register or fiction-specific decisions at the entry.
+# Derivatives inherit prose workflows and keep their specialist decisions
+# in their own entry and references.
 SHARED = (
     "Precedence", "Preserve during stylistic edits", "Unsupported specifics",
     "The deletion test", "Audience flow", "Editing workflow", "Drafting workflow",
@@ -98,13 +96,13 @@ class Consumer:
 def consumer_name(root):
     entry = (root / "SKILL.md").read_text()
     name = re.search(r"^name: ([\w-]+)$", entry.split("\n---\n", 1)[0], re.M)
-    if not name or name[1] not in NAMES or f"]({LINK})" not in entry:
+    if not name or name[1] == "eloquent" or f"]({LINK})" not in entry:
         raise ValueError(f"{root} must declare its derivative name and link to {LINK}")
     return name[1]
 
 
 def inspect_consumer(root, output):
-    name = consumer_name(root)
+    consumer_name(root)
     target = root / "references/eloquent"
     if (root / "references").is_symlink() or target.is_symlink():
         raise ValueError(f"Expected a local resource directory at {target}")
@@ -119,9 +117,7 @@ def inspect_consumer(root, output):
         record = json.loads(lock.read_text())
         if not isinstance(record, dict) or record.get("provider") != "eloquent" or record.get("schema") != 1:
             raise ValueError(f"Unrecognized dependency receipt: {lock}")
-        allowed = {*FILES, VOICE_FILE}
-        if name == "eloquent-johnson":
-            allowed.add("slop_scan.py")
+        allowed = {*FILES, VOICE_FILE, "slop_scan.py"}
         prior = record.get("files")
         if (not isinstance(prior, dict) or not set(FILES) <= set(prior) <= allowed
                 or not all(isinstance(v, str) and re.fullmatch(r"[a-f0-9]{64}", v) for v in prior.values())):
@@ -192,14 +188,18 @@ def main():
                 fd = os.open(root, os.O_RDONLY)
                 locks.callback(os.close, fd)
                 fcntl.flock(fd, fcntl.LOCK_EX if args.apply else fcntl.LOCK_SH)
-            names = {root: consumer_name(root) for root in roots}
-            packages = {name: shared_files(ROOT, with_scanner=name == "eloquent-johnson")
-                        for name in set(names.values())}
-            consumers = [inspect_consumer(p, packages[names[p]]) for p in roots]
+            packages = {
+                root: shared_files(
+                    ROOT,
+                    with_scanner=(root / "references/eloquent/slop_scan.py").is_file(),
+                )
+                for root in roots
+            }
+            consumers = [inspect_consumer(root, packages[root]) for root in roots]
             stale = [c for c in consumers if c.changed]
             if args.apply:
                 for c in stale:
-                    output = packages[names[c.root]]
+                    output = packages[c.root]
                     update(c.root, output)
                     if inspect_consumer(c.root, output).changed:
                         raise ValueError(f"Incomplete dependency update: {c.root}")
