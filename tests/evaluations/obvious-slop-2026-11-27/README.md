@@ -29,6 +29,8 @@ These are five authored examples, one generation per arm per case, with two sess
 - [All ten unedited final answers and per-call metadata](results/writers/)
 - [First judge's grades and reasons](results/judges/first.txt), [second judge's grades and reasons](results/judges/second.txt) and [arm labels in each case](results/order-key.json)
 
+The November experiment pins the public entry at Git commit `2de09d4822900110608975932c432e9d772f3deb`. To repeat it after a skill update, open a worktree at that commit and run the command from this trial’s directory.
+
 To repeat from this directory, use an authenticated Codex CLI with access to both model names and run the following command with a new output directory. This run used codex-cli 0.169.0. Reruns produce fresh model samples.
 
 ```sh
