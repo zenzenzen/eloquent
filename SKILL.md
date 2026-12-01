@@ -1,8 +1,8 @@
 ---
 name: eloquent
-description: Edit and draft general prose that sounds natural, direct, and specific rather than formulaic or AI-generated. Use for emails, essays, blog posts, newsletters, narrative documents, and public-facing copy when the user asks to remove AI slop, cut filler, improve flow, make writing sound human, tighten a draft, or preserve a personal voice. Do not use for manuals, API documentation, READMEs, runbooks, error messages, or code comments — use anti-slop-technical-writing for technical instructions.
+description: Edit and draft general prose that sounds natural, direct, and specific rather than formulaic or AI-generated. Use for emails, essays, blog posts, newsletters, narrative documents, and public-facing copy when the user asks to remove AI slop, cut filler, improve flow, make writing sound human, tighten a draft, or preserve a personal voice. Use for the reader-facing prose of a README or technical explainer when the requested edit concerns the audience, purpose, or voice. Use anti-slop-technical-writing for commands, API contracts, runbooks, error messages, and code comments.
 metadata:
-  revision: "2026-11-27.3-public.1"
+  revision: "2026-11-27.3-public.2"
 ---
 
 # Eloquent Writing

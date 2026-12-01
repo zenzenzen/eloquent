@@ -38,7 +38,7 @@
         "base"
       ],
       "status": "verified",
-      "sha256": "e9e805fa0626702ebac952d58397ce1c9f86aa49228990782e73c670fdff10ca"
+      "sha256": "2e109155f05833285c7680f66bc213c76e26be9c35c926cbc566af5b98fb7004"
     },
     {
       "id": "primary.patterns",
@@ -255,7 +255,7 @@
         "prompts"
       ],
       "status": "verified",
-      "sha256": "97a86ffa7537af111c488a9bdf531c55f548e92122d11703b7138ff5911abc5a"
+      "sha256": "a19912307869e9d651121e50d52b049555fd582c548de5c3011aefc3a80df93d"
     },
     {
       "id": "guide.limits",
@@ -294,7 +294,7 @@
         "writing"
       ],
       "status": "verified",
-      "sha256": "735ce7026472737243ae6c87ac1a1b13dd157bd3f4a148c54abc1629731cc977"
+      "sha256": "076a20888c0b2081fee70cde8c568a00ef900718a8c82d7fe9e24b17314c4c95"
     }
   ],
   "edges": [
