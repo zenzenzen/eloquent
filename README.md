@@ -1,4 +1,6 @@
 # Eloquent
+
+![Eloquent: Edit drafts without losing your voice.](.github/branding/banner.jpg)
 Do you cringe at "Yes, you're absolutely right!" "load-bearing" "it's not X, it's Y"?
 Me too. Haaaate it with a passion.
 
