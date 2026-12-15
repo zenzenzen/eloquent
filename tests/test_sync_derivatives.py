@@ -44,6 +44,18 @@ class DependencyTests(unittest.TestCase):
         self.assertNotIn("/path/to/", core)
         self.assertIn("[the shared editorial guidance](core.md)", self.package["patterns.md"].decode())
 
+    def test_lean_entry_preserves_frozen_derivative_bytes(self):
+        frozen = self.repo / "revisions/2026-12-14/SKILL.before.md"
+        frozen.parent.mkdir(parents=True)
+        entry = self.repo / "SKILL.md"
+        frozen.write_bytes(entry.read_bytes())
+        entry.write_text(
+            '---\nname: eloquent\nmetadata:\n  revision: "lean"\n'
+            '  derivative-source: "revisions/2026-12-14/SKILL.before.md"\n'
+            '---\n\n# Lean default\n'
+        )
+        self.assertEqual(sync.shared_files(self.repo), self.package)
+
     def add_texture(self):
         p = self.repo / "SKILL.md"
         text = p.read_text().replace('revision: "old"', 'revision: "new"')

@@ -1,6 +1,6 @@
 # Updating Eloquent and its derivatives
 
-Start in the Eloquent checkout. Follow [the repository intake order](../AGENTS.md) to load the general skill first, then the selected derivative and its evidence. The checkout’s [entry](../SKILL.md) supplies the shared editorial rules. The two derivatives add different decisions.
+Start in the Eloquent checkout. Follow [the repository intake order](../AGENTS.md) to load the general skill first, then the selected derivative and its evidence. The checkout’s [entry](../SKILL.md) handles general editing. When its metadata has a `derivative-source` pin, derivative exports keep using that frozen public entry instead of adopting the new default. Change a pin only after testing the resulting specialist packages.
 
 | Change | Maintained source |
 | --- | --- |
@@ -39,7 +39,7 @@ python3 scripts/sync_derivatives.py --apply "/absolute/path/to/authorly"
 python3 scripts/sync_derivatives.py --check "/absolute/path/to/authorly"
 ```
 
-The commands read the canonical checkout entry. They verify that the consumer is a recognized derivative and explicitly links to the shared file. Check mode returns 0 when current, 1 when a refresh is due, and 2 for invalid input or local changes requiring attention. Apply checks every target before writing. A second apply on current files does nothing.
+The commands read the canonical checkout entry. They honor the checkout entry’s derivative-source pin, if present, and verify that the consumer is a recognized derivative and explicitly links to the shared file. Check mode returns 0 when current, 1 when a refresh is due, and 2 for invalid input or local changes requiring attention. Apply checks every target before writing. A second apply on current files does nothing.
 
 ## Set up another checkout
 

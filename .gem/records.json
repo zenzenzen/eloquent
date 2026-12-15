@@ -25,20 +25,20 @@
         "installation"
       ],
       "status": "verified",
-      "sha256": "71c4ea73c5d7c3ee6a13d3245e1b6620944036b82997e6cbff9ea42efbe50861"
+      "sha256": "b18c51dcb7de82180a0299f575d7bab84bb2404f0d2a4f2be7bbdfd15ce3dd43"
     },
     {
       "id": "primary.eloquent",
       "kind": "skill",
       "path": "SKILL.md",
-      "title": "Public .3 edition of the general editorial instructions",
+      "title": "Lean general editorial instructions",
       "tags": [
         "current",
         "general",
         "base"
       ],
       "status": "verified",
-      "sha256": "e9e805fa0626702ebac952d58397ce1c9f86aa49228990782e73c670fdff10ca"
+      "sha256": "a0b5c84bff04475fc4079457eab07107ebfb6d81e30b01bdc16516e83e47b665"
     },
     {
       "id": "primary.patterns",
@@ -63,7 +63,7 @@
         "derivative"
       ],
       "status": "verified",
-      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
+      "sha256": "c85900aeddd799c3e26286e54455770608ce610d0c7cf33dfde98f7a6f05253a"
     },
     {
       "id": "route.personal-derivative",
@@ -76,7 +76,7 @@
         "voice"
       ],
       "status": "verified",
-      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
+      "sha256": "c85900aeddd799c3e26286e54455770608ce610d0c7cf33dfde98f7a6f05253a"
     },
     {
       "id": "route.loom-authorly",
@@ -90,7 +90,7 @@
         "consumer"
       ],
       "status": "verified",
-      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
+      "sha256": "c85900aeddd799c3e26286e54455770608ce610d0c7cf33dfde98f7a6f05253a"
     },
     {
       "id": "route.adapters",
@@ -130,7 +130,7 @@
         "dependency"
       ],
       "status": "verified",
-      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
+      "sha256": "c85900aeddd799c3e26286e54455770608ce610d0c7cf33dfde98f7a6f05253a"
     },
     {
       "id": "update.sync",
@@ -143,7 +143,7 @@
         "drift"
       ],
       "status": "verified",
-      "sha256": "efb3af6561461441f4234b0e4102346eae738fd2c37119176b6f41b82e3b455f"
+      "sha256": "a2a501dd4800199c4bb7b9cb6e2d5a2b1bf6e19dac14b2774b278db65218a513"
     },
     {
       "id": "verification.fixtures",
@@ -183,7 +183,7 @@
         "release"
       ],
       "status": "verified",
-      "sha256": "cb1c61409f7ce94fad5fa8e3f8a14977399bb3c359f0dde33ca972348fa05452"
+      "sha256": "c85900aeddd799c3e26286e54455770608ce610d0c7cf33dfde98f7a6f05253a"
     },
     {
       "id": "verification.register-voice-2026-11-27",
@@ -255,7 +255,7 @@
         "prompts"
       ],
       "status": "verified",
-      "sha256": "97a86ffa7537af111c488a9bdf531c55f548e92122d11703b7138ff5911abc5a"
+      "sha256": "f08e8a0bf4fd1a4ef01a7c257315a8a802d09b09ed437f955f7e4a6c460156c1"
     },
     {
       "id": "guide.limits",

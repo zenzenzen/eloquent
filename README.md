@@ -37,8 +37,9 @@ sound, stress, clause order, density and the timing of a detail or a reply.
 It takes its evidence from the passage you supply.
 
 The guide is an opt-in preview. The [trial record](revisions/2026-11-27.7/record.md)
-explains why the public entry is based on revision .3. Its public edition
-uses new fictional examples in the narrative reference.
+explains why the November voice guide remains optional. The current
+[revision record](revisions/2026-12-14/record.md) describes the shorter
+default and its evaluation.
 
 ## Samples
 
