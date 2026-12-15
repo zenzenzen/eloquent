@@ -1,6 +1,6 @@
 # Eloquent revision history
 
-The November experiments used the canonical entry `2026-11-27.3` as their baseline. The [entry distributed here](../SKILL.md) is `2026-11-27.3-public.1`, an edition prepared for public use. The trial counts below describe the original participants. They do not measure the public edition.
+The November experiments used the canonical entry `2026-11-27.3` as their baseline. The [current public entry](../SKILL.md) uses the editorial instructions from `2026-11-27.3-public.1`. Edition [`.3-public.2`](2026-12-01/record.md) updates the catalog description for reader-facing technical prose. The trial counts below describe the original participants. They do not measure the public edition.
 
 | Date and revision | Change or decision |
 | --- | --- |

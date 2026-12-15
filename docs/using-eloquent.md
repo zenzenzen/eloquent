@@ -2,6 +2,10 @@
 
 Start your request with `$eloquent` in Codex or `/eloquent` in Claude Code. Paste your draft or notes after the request. If the assistant can read the file, you can give its path instead. [Install in Codex](../README.md#install-in-codex) · [Install in Claude Code](../README.md#install-in-claude-code)
 
+## Explain why someone would use a tool
+
+For the opening of a README, give Eloquent a reader and a task the tool helps them finish. For example, “$eloquent Rewrite the first paragraph for a librarian importing a catalog. The tool lists the rows that need corrections before import. Keep the command examples exact.” Use the technical-writing workflow to check command behavior against the implementation.
+
 ## Give a draft a light edit
 
 Suppose you’re writing to other volunteers before a show. Here’s a fictional draft.
