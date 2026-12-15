@@ -1,6 +1,6 @@
 # Eloquent revision history
 
-The November experiments used the canonical entry `2026-11-27.3` as their baseline. The [entry distributed here](../SKILL.md) is `2026-11-27.3-public.1`, an edition prepared for public use. The trial counts below describe the original participants. They do not measure the public edition.
+The November experiments used the canonical entry `2026-11-27.3` as their baseline. The [entry distributed here](../SKILL.md) is `2026-12-14.1`. The November trial counts below describe those original participants, not the current edition.
 
 | Date and revision | Change or decision |
 | --- | --- |
@@ -12,6 +12,8 @@ The November experiments used the canonical entry `2026-11-27.3` as their baseli
 | [November 27 · .5](2026-11-27.5/record.md) | Both versions passed all four creative edits. The candidate changed a reader’s choice in a notice. Retained .3. |
 | [November 27 · .6](2026-11-27.6/record.md) | Both controls passed. One judge found that a rearrangement weakened the timing of a reply. Retained .3. |
 | [November 27 · .7](2026-11-27.7/record.md) | Both versions passed the voice criteria. The candidate changed the capitalization inside a quotation. Retained .3 and made the [experimental guide](2026-11-27.7/references/voice-texture.md) available on request. |
+
+| [December 14 · .1](2026-12-14/record.md) | Shortened the general entry and made pattern review opt-in; kept the previous derivative projection. |
 
 ## Frozen entries
 

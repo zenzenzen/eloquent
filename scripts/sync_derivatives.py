@@ -37,7 +37,14 @@ def json_bytes(value):
 
 
 def shared_files(root, with_scanner=False):
-    source = (root / "SKILL.md").read_bytes()
+    entry = (root / "SKILL.md").read_bytes()
+    header = entry.decode().removeprefix("---\n").partition("\n---\n")[0]
+    pin = re.search(r'^  derivative-source: "([^"]+)"$', header, re.M)
+    source = entry
+    if pin:
+        if not re.fullmatch(r"revisions/\d{4}-\d{2}-\d{2}/SKILL\.before\.md", pin[1]):
+            raise ValueError("Expected a repository-relative frozen derivative source")
+        source = (root / pin[1]).read_bytes()
     reference = (root / "references/anti-patterns.md").read_bytes()
     text = source.decode()
     head, separator, body = text.removeprefix("---\n").partition("\n---\n")
@@ -65,6 +72,7 @@ def shared_files(root, with_scanner=False):
     content = content.replace(f"({voice_path})", f"({VOICE_FILE})")
     patterns = reference.decode().replace("SKILL.md", "[the shared editorial guidance](core.md)")
     output = {"core.md": content.encode(), "patterns.md": patterns.encode()}
+    # SKILL.md is the logical source key; keep projection receipts stable.
     inputs = {"SKILL.md": digest(source), "references/anti-patterns.md": digest(reference)}
     if VOICE_SECTION in sections:
         texture = (root / voice_path).read_bytes()

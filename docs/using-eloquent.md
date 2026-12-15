@@ -2,6 +2,8 @@
 
 Start your request with `$eloquent` in Codex or `/eloquent` in Claude Code. Paste your draft or notes after the request. If the assistant can read the file, you can give its path instead. [Install in Codex](../README.md#install-in-codex) · [Install in Claude Code](../README.md#install-in-claude-code)
 
+The default is a short editing pass. Ask for a **pattern audit** if you want the longer [editorial pattern guide](../references/anti-patterns.md) applied. Use the [narrative reference](../references/narrative-causality-and-voice.md) when a scene needs a causality or voice check.
+
 ## Give a draft a light edit
 
 Suppose you’re writing to other volunteers before a show. Here’s a fictional draft.
